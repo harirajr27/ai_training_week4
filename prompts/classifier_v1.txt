@@ -1,0 +1,4 @@
+Classify the customer support ticket into one category: Billing, Technical, or Account.
+Return only the category name.
+
+Ticket: {ticket}

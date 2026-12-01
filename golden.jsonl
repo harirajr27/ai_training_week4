@@ -1,0 +1,12 @@
+{"ticket": "My credit card was billed twice for the April subscription.", "category": "Billing"}
+{"ticket": "Can I get a GST invoice for my last payment?", "category": "Billing"}
+{"ticket": "I cancelled my account last week so stop taking money from my card!", "category": "Billing"}
+{"ticket": "My payment failed even though my card is active, please help.", "category": "Billing"}
+{"ticket": "The mobile app crashes every time I open the analytics tab.", "category": "Technical"}
+{"ticket": "API requests are timing out with a 504 error since morning.", "category": "Technical"}
+{"ticket": "I cannot log in because your server keeps throwing a 500 internal error.", "category": "Technical"}
+{"ticket": "Dark mode toggle is broken on Safari after yesterday's update.", "category": "Technical"}
+{"ticket": "I forgot my password and the reset link expired.", "category": "Account"}
+{"ticket": "Please change the primary email address on my profile.", "category": "Account"}
+{"ticket": "I got a new phone and need my 2FA reset so I can log in.", "category": "Account"}
+{"ticket": "My login is blocked after too many wrong attempts, please unlock my profile.", "category": "Account"}
